@@ -1,0 +1,84 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+/* ============================================
+   VibePath Design System — Token Architecture
+   Primitive -> Semantic -> Component tokens
+   ============================================ */
+
+/* Platform-specific font families */
+@media android {
+  :root {
+    --font-mono: monospace;
+    --font-rounded: normal;
+    --font-serif: serif;
+    --font-sans: normal;
+  }
+}
+
+@media ios {
+  :root {
+    --font-mono: ui-monospace;
+    --font-serif: ui-serif;
+    --font-sans: system-ui;
+    --font-rounded: ui-rounded;
+  }
+}
+
+@layer theme {
+  @theme {
+    /* === COLORS — Light Mode === */
+    --color-bg-primary: #FFFFFF;
+    --color-bg-secondary: #F7F9FA;
+    --color-bg-tertiary: #EFF3F4;
+    --color-bg-inverse: #0F1419;
+    --color-bg-brand: #1D9BF0;
+    --color-bg-brand-hover: #1A8CD8;
+    --color-bg-success: #00BA7C;
+    --color-bg-warning: #FFD400;
+    --color-bg-danger: #F4212E;
+    --color-bg-card: #FFFFFF;
+
+    --color-text-primary: #0F1419;
+    --color-text-secondary: #536471;
+    --color-text-tertiary: #8B98A5;
+    --color-text-inverse: #FFFFFF;
+    --color-text-brand: #1D9BF0;
+    --color-text-success: #00BA7C;
+    --color-text-danger: #F4212E;
+    --color-text-link: #1D9BF0;
+
+    --color-border-primary: #EFF3F4;
+    --color-border-secondary: #CFD9DE;
+    --color-border-focus: #1D9BF0;
+
+    --color-icon-primary: #0F1419;
+    --color-icon-secondary: #536471;
+    --color-icon-brand: #1D9BF0;
+  }
+}
+
+/* === DARK MODE === */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  .dark {
+    --color-bg-primary: #000000;
+    --color-bg-secondary: #16181C;
+    --color-bg-tertiary: #1D1F23;
+    --color-bg-inverse: #D6D9DB;
+    --color-bg-card: #16181C;
+
+    --color-text-primary: #E7E9EA;
+    --color-text-secondary: #71767B;
+    --color-text-tertiary: #536471;
+    --color-text-inverse: #0F1419;
+
+    --color-border-primary: #2F3336;
+    --color-border-secondary: #3E4144;
+
+    --color-icon-primary: #E7E9EA;
+    --color-icon-secondary: #71767B;
+  }
+}
