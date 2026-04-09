@@ -1,0 +1,57 @@
+import type { Notification } from "./types";
+
+export const mockNotifications: Notification[] = [
+  {
+    id: "n1",
+    type: "like",
+    actor: { id: "2", name: "Ayşe Demir", handle: "aysedemir", avatarUri: "https://i.pravatar.cc/150?u=ayse" },
+    message: "gönderini beğendi",
+    postPreview: "Kadıköy'de harika bir gün batımı...",
+    isRead: false,
+    createdAt: "2026-04-07T10:30:00Z",
+  },
+  {
+    id: "n2",
+    type: "comment",
+    actor: { id: "3", name: "Mehmet Kaya", handle: "mehmetkaya", avatarUri: "https://i.pravatar.cc/150?u=mehmet" },
+    message: "gönderine yorum yaptı",
+    postPreview: "Moda Sahili'nde kahve keyfi ☕",
+    isRead: false,
+    createdAt: "2026-04-07T09:15:00Z",
+  },
+  {
+    id: "n3",
+    type: "follow",
+    actor: { id: "5", name: "Emre Çelik", handle: "emrecelik", avatarUri: "https://i.pravatar.cc/150?u=emre" },
+    message: "seni takip etmeye başladı",
+    isRead: false,
+    createdAt: "2026-04-07T08:00:00Z",
+  },
+  {
+    id: "n4",
+    type: "repost",
+    actor: { id: "6", name: "Selin Öztürk", handle: "selinozturk", avatarUri: "https://i.pravatar.cc/150?u=selin" },
+    message: "gönderini yeniden paylaştı",
+    postPreview: "İstiklal Caddesi'nde sokak müziği...",
+    isRead: true,
+    createdAt: "2026-04-06T22:45:00Z",
+  },
+  {
+    id: "n5",
+    type: "mention",
+    actor: { id: "4", name: "Zeynep Arslan", handle: "zeyneparslan", avatarUri: "https://i.pravatar.cc/150?u=zeynep" },
+    message: "senden bahsetti",
+    postPreview: "Bugün @ali ile Beşiktaş'ta...",
+    isRead: true,
+    createdAt: "2026-04-06T18:30:00Z",
+  },
+  {
+    id: "n6",
+    type: "like",
+    actor: { id: "7", name: "Can Polat", handle: "canpolat", avatarUri: "https://i.pravatar.cc/150?u=can" },
+    message: "gönderini beğendi",
+    postPreview: "Nişantaşı'nda brunch zamanı 🥐",
+    isRead: true,
+    createdAt: "2026-04-06T14:00:00Z",
+  },
+];
